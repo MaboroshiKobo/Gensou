@@ -1,13 +1,13 @@
 name = "Gensou"
 author = "Maboroshi"
-version = "26.3-3.0.2"
+version = "26.4.1-1.0.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "fad0340583abbab23c0d983c9175e9a7d7accb6f3538d81fbdd5d79de55e5dc9"
+hash = "92a73af3a7128c32c34b787d2900579e8ed0668c05e12296b3281d23878765a8"
 
 [versions]
 fabric = "0.20.1"
-minecraft = "26.3"
+minecraft = "26.4.1"

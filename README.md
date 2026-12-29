@@ -31,7 +31,7 @@ Gensou is a clean, lightweight Fabric modpack built to deliver a smooth, complet
 
 ## Versioning
 
-Gensou follows a structured release pattern combining the target Minecraft version with the modpack version (`Minecraft Version-Modpack Version`, such as `26.3-3.0.0`):
+Gensou follows a structured release pattern combining the target Minecraft version with the modpack version (`Minecraft Version-Modpack Version`, such as `26.4-1.0.0`):
 
 - Major (`?.x.x`) - Mod additions, structural removals, or engine upgrades.
 - Minor (`x.?.x`) - Configuration updates, mod swaps, or behavioral adjustments.
